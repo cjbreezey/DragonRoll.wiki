@@ -15,6 +15,7 @@ DragonRoll, a Crunchyroll clone, is a video streaming and reading website that a
 
 4. **Anime Episode List**
    * Logged in users can click on either an anime title and be redirected to the episode list of clicked title
+   * Logged in users can sort episode list based on newest or oldest episodes to appear first
 
 5. **Bookmarks**
    * Logged in users can click the bookmark tab that will navigate the user to all animes and mangas that they have bookmarked
