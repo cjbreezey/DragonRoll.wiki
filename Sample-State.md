@@ -11,24 +11,24 @@
       2: {
         id: 2,
         title: "God of High School"
-        body: "bluebirds also like blue potatoes",
+        description: "bluebirds also like blue potatoes",
         bookmarkId: null,
       },
       3: {
         id: 3,
         title: "Pokemon"
-        body: "bluebirds are more like fruit",
+        description: "bluebirds are more like fruit",
         bookmarkId: 7,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "jd eats booty",       
+        username: "anime_lover123",       
       },
       7: {
         id: 7,
-        username: "jon the fuccboi",
+        username: "tickle_me_elmo",
       }
     },
   },
