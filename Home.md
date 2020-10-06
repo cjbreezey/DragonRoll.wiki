@@ -5,7 +5,7 @@ Welcome to the DragonRoll wiki!
 DragonRoll Live
 
 * [MVP list](https://github.com/cjbreezey/DragonRoll/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/cjbreezey/DragonRoll/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend Routes
