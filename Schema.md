@@ -12,7 +12,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-### `Anime`
+### `Animes`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
