@@ -13,15 +13,14 @@ DragonRoll, a Crunchyroll clone, is a video streaming and reading website that a
    * Logged in users can navigate to all available animes to stream
    * Logged in users can bookmark anime titles to add to a "bookmark" tab
 
-4. **Manga List**
-   * Logged in users can navigate to all available mangas to read
-   * Logged in users can bookmark mangas to add to a "bookmark" tab
+4. **Anime Episode List**
+   * Logged in users can click on either an anime title and be redirected to the episode list of clicked title
 
 5. **Bookmarks**
    * Logged in users can click the bookmark tab that will navigate the user to all animes and mangas that they have bookmarked
    * Bookmarks tab will allow the user to navigate to the episode/chapter list of bookmarked item
 
-6. **Episode/Chapter List**
-   * Logged in users can click on either an anime title or manga title and be redirected to the episode/chapter list of clicked title
+6. **Embedded Trailer Link**
+   * Logged in users can click on a specific episode and it will redirect to a new page that plays a trailer to the anime
 
 7. **Production README**
