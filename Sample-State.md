@@ -11,13 +11,13 @@
       2: {
         id: 2,
         title: "God of High School"
-        description: "bluebirds also like blue potatoes",
+        description: "high schoolers are godlike",
         bookmarkId: null,
       },
       3: {
         id: 3,
         title: "Pokemon"
-        description: "bluebirds are more like fruit",
+        description: "pokemon is the OG anime",
         bookmarkId: 7,
       }
     },
