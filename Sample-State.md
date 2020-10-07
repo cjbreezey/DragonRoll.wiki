@@ -4,19 +4,19 @@
     animes: {
       1: {
         id: 1,
-        title: "Naruto"
+        title: "Naruto",
         description: "Anime is nice",
         bookmarkId: 11,
       },
       2: {
         id: 2,
-        title: "God of High School"
+        title: "God of High School",
         description: "high schoolers are godlike",
         bookmarkId: null,
       },
       3: {
         id: 3,
-        title: "Pokemon"
+        title: "Pokemon",
         description: "pokemon is the OG anime",
         bookmarkId: 7,
       }
