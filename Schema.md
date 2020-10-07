@@ -22,6 +22,16 @@
 | updated_at  | datetime  | not null                  |
 * index on `title, unique: true`
 
+### `Tags`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| anime_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* anime_id references `anime`
+* index on `anime_id, unique :true`
+
 ### `Bookmarks`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
