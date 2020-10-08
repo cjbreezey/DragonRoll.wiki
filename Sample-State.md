@@ -31,6 +31,16 @@
         username: "tickle_me_elmo",
       }
     },
+    bookmarks: {
+      1: {
+        user_id: 11,
+        anime_id: 2,       
+      },
+      2: {
+        user_id: 7,
+        anime_id: 3,
+      }
+    },
   },
   ui: {
     loading: true/false
