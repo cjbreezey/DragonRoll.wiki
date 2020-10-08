@@ -7,5 +7,5 @@ DragonRoll Live
 * [MVP list](https://github.com/cjbreezey/DragonRoll/wiki/MVP-List)
 * [Schema](https://github.com/cjbreezey/DragonRoll/wiki/Schema)
 * [Sample State](https://github.com/cjbreezey/DragonRoll/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend Routes](https://github.com/cjbreezey/DragonRoll/wiki/Frontend-Routes)
 * Backend Routes
