@@ -11,7 +11,7 @@
 * `/Anime/:animeId`
    * `AnimeIndex`
       * `AnimeIndexItem`
-* `/Anime/:animeId/:videoId`
+* `/Anime/:animeId/:video_id`
    * `AnimeIndex`
       * `VideoItem`
 * `/bookmarks`
