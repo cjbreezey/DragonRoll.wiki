@@ -13,12 +13,12 @@
 
 **`Anime`**
 * `GET /api/animes` - returns list of all Animes available
-* `GET /api/animes/:animeId` - returns specific Anime
+* `GET /api/animes/:anime_id` - returns specific Anime
 
 **`videos`**
 * `GET /api/video/id` - gets a particular video from Anime Title
 
 **`bookmarks`**
-* `GET /api/:userId/bookmarks` - gets a list of videos bookmarked
-* `POST /api/:userId/bookmarks` - adds a video to bookmarks
-* `DELETE /api/:userId/bookmarks` - removes a video from bookmarks
+* `GET /api/:user_id/bookmarks` - gets a list of videos bookmarked
+* `POST /api/:user_id/bookmarks` - adds a video to bookmarks
+* `DELETE /api/:user_id/bookmarks` - removes a video from bookmarks
