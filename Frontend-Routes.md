@@ -3,16 +3,16 @@
 * `/`
    * `Home`
 * `/login`
-   * `SessionForm`
+   * `sessionForm`
 * `/SignUp`
-   * `SessionForm`
+   * `sessionForm`
 * `/Anime`
-   * `AnimeIndex`
+   * `animeIndex`
 * `/Anime/:animeId`
-   * `AnimeIndex`
-      * `AnimeIndexItem`
-* `/Anime/:animeId/:video_id`
-   * `AnimeIndex`
-      * `VideoItem`
+   * `animeIndex`
+      * `animeIndexItem`
+* `/Anime/:animeId/:videoId`
+   * `animeIndex`
+      * `videoItem`
 * `/bookmarks`
-   * `AnimeIndexItem`
+   * `animeIndexItem`
