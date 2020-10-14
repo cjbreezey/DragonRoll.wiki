@@ -2,7 +2,7 @@ Welcome to the DragonRoll wiki!
 
 # DragonRoll Design Documents
 
-[https://dragonroll-1.herokuapp.com/#/](DragonRoll Live)
+[DragonRoll](https://dragonroll-1.herokuapp.com/#/)
 
 * [MVP list](https://github.com/cjbreezey/DragonRoll/wiki/MVP-List)
 * [Schema](https://github.com/cjbreezey/DragonRoll/wiki/Schema)
