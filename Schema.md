@@ -19,6 +19,7 @@
 | id          | integer   | not null, primary key     |
 | title       | string    | not null, indexed, unique |
 | description | string    | not null                  |
+| genre       | string    | not null, indexed         |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 * index on `title, unique: true`
