@@ -23,11 +23,11 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 * index on `title, unique: true`
-* `has_many videos`
+* `has_many episodes`
 * `has_many tags`
 * `has_one bookmark`
 
-### `Videos`
+### `Episodes`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
